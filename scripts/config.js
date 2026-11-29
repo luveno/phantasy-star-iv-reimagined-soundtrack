@@ -6,13 +6,13 @@
 window.PSIV_CONFIG = {
   downloads: {
     // Paste the public release URLs here, for example GitHub Releases asset links.
-    installer: "http://placeholder.com",
-    audioOnly: "http://placeholder.com",
-	mp3: "http://placeholder.com"
+    installer: "https://github.com/luveno/phantasy-star-iv-reimagined-soundtrack/releases/download/0.1.0/PSIV-Reimagined-Soundtrack-Setup.exe",
+    audioOnly: "https://github.com/luveno/phantasy-star-iv-reimagined-soundtrack/releases/download/0.1.0/PSIV_Reimagined_Soundtrack_WAV.zip",
+	mp3: "https://github.com/luveno/phantasy-star-iv-reimagined-soundtrack/releases/download/0.1.0/PSIV_Reimagined_Soundtrack_MP3.zip"
   },
 
   // Direct URL to the prebuilt Windows DLL for the project-tested core revision.
-  coreBinaryUrl: "http://placeholder.com",
+  coreBinaryUrl: "https://github.com/luveno/phantasy-star-iv-reimagined-soundtrack/releases/download/0.1.0/genesis_plus_gx.zip",
 
   // Use the final public channel URL. Example: https://www.youtube.com/@ChannelHandle
   youtubeChannelUrl: "https://www.youtube.com/@ascronicasdeluveno9136",
