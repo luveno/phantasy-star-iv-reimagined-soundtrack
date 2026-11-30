@@ -52,7 +52,7 @@ If you already use RetroArch, download the core package supplied with the releas
 
 The recommended **CD-DA Volume** setting is **60%**. This is the project's suggested balance between the CD-quality soundtrack and the original Mega Drive sound effects.
 
-For the exact ROM requirements, package contents and step-by-step setup instructions, read the documentation included with the [latest release](https://github.com/OWNER/REPOSITORY/releases/latest).
+For the exact ROM requirements, package contents and step-by-step setup instructions, read the documentation included with the [latest release](https://github.com/luveno/phantasy-star-iv-reimagined-soundtrack/releases).
 
 ## Downloads
 
@@ -67,9 +67,7 @@ All public distribution packages are published through **GitHub Releases**. Each
 
 **No ROM or BPS patch is included in any package.** The installer asks you to provide both files. The WAV archive does not include a game ROM, patch or emulator. The MP3 archive is intended for standalone listening.
 
-➡️ **[Browse all releases](https://github.com/OWNER/REPOSITORY/releases)**
-
-> Before publishing, replace `OWNER/REPOSITORY` in the release links with the actual GitHub account or organization and repository name.
+➡️ **[Browse all releases](https://github.com/luveno/phantasy-star-iv-reimagined-soundtrack/releases)**
 
 ## Installation and release documentation
 
