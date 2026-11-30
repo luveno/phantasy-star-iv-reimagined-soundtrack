@@ -1,0 +1,7 @@
+Repo: https://github.com/libretro/RetroArch.git
+Branch: master
+Rev: 69a4f0ea1e8aaf442ae4858f2e7f2b31a1776576
+
+This file identifies the exact upstream source revision corresponding to the supplied
+RetroArch build. The repository URL alone is not a version pin; use the
+revision above when obtaining or rebuilding the source.

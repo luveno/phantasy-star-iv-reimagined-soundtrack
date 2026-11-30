@@ -1,0 +1,22 @@
+Floating IPS (FLIPS) source-code information
+
+Upstream repository:
+https://github.com/Sir-Walrus/Flips
+
+Selected official release:
+v198
+Release commit:
+359d414
+
+Corresponding source archive (download this exact tag):
+https://github.com/Sir-Walrus/Flips/archive/refs/tags/v198.zip
+
+The Windows executable to be embedded in the installer must be the official v198
+Windows build, renamed to flips.exe and placed next to this file in the Tools folder.
+The source archive should be saved as flips-v198-source.zip in the Tools folder.
+
+Do not substitute an unrelated version or a third-party fork without reviewing its
+source, license, and compatibility with this installer script.
+
+FLIPS is licensed under GNU GPL version 3 or later. The full license is supplied as
+GPL-3.0.txt and Documentation/Licenses/FLIPS/COPYING.txt.

@@ -1,0 +1,7 @@
+Repo: https://github.com/libretro/Genesis-Plus-GX
+Branch: master
+Rev: 83485a2730ae790ce07dd0803ed73bc4ca85c70c
+
+This file identifies the exact upstream source revision corresponding to the supplied
+Genesis Plus GX  core build. The repository URL alone is not a version pin; use the
+revision above when obtaining or rebuilding the source.
